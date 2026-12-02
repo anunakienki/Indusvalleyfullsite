@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enter the competitions — Section 31</title>
+<meta name="description" content="Cube Clash, COD Mobile (1v1, 2v2, squads) and Chess at the Section 31 stall, Sasol Raisethorpe Market, 18–20 December. Sign up online, pay at the stall.">
+<meta name="theme-color" content="#07090d">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Section 31 Geek Weekend · 18–20 Dec · Enter now">
+<meta property="og:description" content="Cube Clash · COD Mobile 1v1, 2v2 & squads · Chess. Sasol Raisethorpe Market. Sign up online, pay at the stall.">
+<meta property="og:image" content="https://indusvalley.earth/section31/assets/og-image.png">
+<link rel="stylesheet" href="../css/section31.css?v=20261201a">
+<style>
+/* page-only styles; tokens, fonts, .btn and .card come from ../css/section31.css */
+.top{position:sticky;top:0;z-index:5;background:rgba(7,9,13,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.xbrand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-family:var(--display);font-weight:700;letter-spacing:.06em}
+.xbrand svg{width:34px;height:34px;color:var(--cyan)}
+.xhero{padding:44px 0 18px;position:relative;overflow:hidden}
+.xhero::after{content:"";position:absolute;inset:auto -10% -40px;height:160px;background:repeating-linear-gradient(90deg,rgba(25,227,255,.10) 0 1px,transparent 1px 56px),repeating-linear-gradient(0deg,rgba(25,227,255,.08) 0 1px,transparent 1px 28px);transform:perspective(300px) rotateX(58deg);pointer-events:none;mask-image:linear-gradient(transparent,#000 70%)}
+.xhero h1{font-family:var(--display);font-size:clamp(34px,6vw,58px);line-height:1.02;margin:10px 0 12px;text-wrap:balance}
+.xhero p{max-width:62ch;color:var(--dim);margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.xchip{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;border:1px solid var(--line2);border-radius:999px;padding:6px 12px;color:var(--text);white-space:nowrap}
+.xchip b{color:var(--amber);font-weight:500}
+h2.sec{font-family:var(--display);font-size:clamp(22px,3vw,30px);margin:34px 0 6px}
+.comps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:12px;margin-top:14px}
+.comp{position:relative;text-align:left;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;min-height:150px;display:flex;flex-direction:column;gap:6px;transition:border-color .15s,box-shadow .15s,transform .15s}
+.comp:hover{transform:translateY(-2px);border-color:var(--line2)}
+.comp.soon{opacity:.45;cursor:default}.comp.soon:hover{transform:none;border-color:var(--line)}
+.comp[aria-checked=true]{border-color:var(--z);box-shadow:0 0 0 1px var(--z),0 0 26px color-mix(in srgb,var(--z) 30%,transparent)}
+.comp .ck{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--z)}
+.comp .cn{font-family:var(--display);font-weight:700;font-size:1.2rem;line-height:1.15}
+.comp .cw{color:var(--dim);font-size:.86rem}
+.comp .cp{margin-top:auto;font-family:var(--display);font-weight:600;color:var(--text)}
+.comp .cs{font-family:var(--mono);font-size:.7rem;color:var(--faint)}
+.comp .cs.low{color:var(--amber)}.comp .cs.full{color:var(--alert)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;margin-top:18px;align-items:start}
+.xbrief h3{font-family:var(--display);margin:4px 0 10px;font-size:1.4rem}
+.xbrief dl{display:grid;grid-template-columns:7.5em 1fr;gap:8px 12px;margin:0}
+.xbrief dt{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);padding-top:3px}
+.xbrief dd{margin:0}
+.xbrief ul{margin:12px 0 0;padding-left:18px;color:var(--dim)}
+form .row{margin-bottom:14px}
+label.l{display:block;font-size:.86rem;color:var(--dim);margin-bottom:6px}
+.in{width:100%;min-height:48px;padding:10px 14px;font-size:16px;background:#05080c;border:1px solid var(--line);border-radius:10px;color:var(--text)}
+.in:focus{border-color:var(--cyan);outline:none;box-shadow:0 0 0 3px rgba(25,227,255,.18)}
+.in.bad{border-color:var(--alert)}
+.pl{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tick{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;color:var(--text);cursor:pointer}
+.tick input{width:22px;height:22px;margin-top:1px;accent-color:var(--cyan);flex:none}
+.days{display:flex;gap:8px;flex-wrap:wrap}
+.days label{flex:1;min-width:90px}
+.days input{position:absolute;opacity:0}
+.days span{display:block;text-align:center;padding:11px;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-family:var(--mono);font-size:.8rem}
+.days input:checked+span{border-color:var(--z);color:var(--z);background:color-mix(in srgb,var(--z) 10%,transparent)}
+.days input:focus-visible+span{outline:2px solid var(--cyan);outline-offset:2px}
+.guard{border-left:2px solid var(--amber);padding-left:12px;margin:10px 0 0}
+.err{color:var(--alert);min-height:1.4em;margin:6px 0 0;font-size:.92rem}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.btn.big{width:100%;min-height:52px;font-size:.86rem}
+.btn[disabled]{opacity:.6;cursor:wait}
+.done{text-align:center;padding:28px 18px}
+.done .xcode{font-family:var(--display);font-weight:700;font-size:clamp(40px,10vw,72px);letter-spacing:.06em;color:var(--z);margin:6px 0;text-shadow:0 0 24px color-mix(in srgb,var(--z) 45%,transparent)}
+.done .btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+.sched{display:grid;gap:10px;margin-top:14px}
+.day{display:grid;grid-template-columns:8.5em 1fr;gap:12px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.day b{font-family:var(--display)}
+.day .dt2{font-family:var(--mono);font-size:.78rem;color:var(--amber);white-space:nowrap}
+.day ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+.day li{display:grid;grid-template-columns:5.5em 1fr;gap:8px}
+.finale{border-color:var(--amber);background:linear-gradient(90deg,rgba(255,180,84,.12),transparent),var(--panel)}
+.demo{background:rgba(255,180,84,.12);border:1px solid var(--amber);color:var(--amber);padding:8px 12px;border-radius:10px;font-size:.85rem;margin-top:14px}
+.f{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 40px;color:var(--faint);font-size:.85rem}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}.pl{grid-template-columns:1fr}.day{grid-template-columns:1fr}.xbrief dl{grid-template-columns:6.5em 1fr}}
+@media(prefers-reduced-motion:reduce){.comp{transition:none}.comp:hover{transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="badge31" viewBox="0 0 100 100">
+    <polygon points="50,3 91,24 91,66 50,97 9,66 9,24" fill="none" stroke="currentColor" stroke-width="3"/>
+    <polygon points="50,15 80,30 80,61 50,84 20,61 20,30" fill="currentColor" fill-opacity=".09" stroke="currentColor" stroke-width="1.2"/>
+    <path d="M9 24 L27 33 M91 24 L73 33 M50 97 L50 84 M9 66 L20 61 M91 66 L80 61" stroke="currentColor" stroke-width="2" fill="none"/>
+    <text x="50" y="58" text-anchor="middle" font-family="Space Grotesk, system-ui, sans-serif" font-size="29" font-weight="700" letter-spacing="1" fill="currentColor">31</text>
+  </symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="xbrand" href="../"><svg aria-hidden="true"><use href="#badge31"/></svg>SECTION 31</a>
+  <a class="btn" href="#schedule">Weekend schedule</a>
+</div></header>
+
+<main id="main">
+<section class="xhero"><div class="wrap">
+  <div class="kicker" style="--z:var(--amber)">Geek weekend · Section 31 stall</div>
+  <h1>Enter the arena</h1>
+  <p>COD Mobile tournament and EA FC Mobile league from this weekend, plus speed cubes any time and chess, at the Sasol Raisethorpe Market. Sign up here in a minute, get your entry code, then pay at the Section 31 stall before you play.</p>
+  <div class="facts">
+    <span class="xchip">COD starts this weekend · 4–6 Dec</span>
+    <span class="xchip">Sasol Raisethorpe Market</span>
+    <span class="xchip">COD &amp; FC Mobile winners <b>Sat 19 Dec · 5pm</b></span><span class="xchip">Cube &amp; chess <b>18–20 Dec</b></span>
+    <span class="xchip">Open to all ages</span>
+  </div>
+  <div class="demo" id="demoNote" hidden>Test mode: entries are not sent anywhere.</div>
+</div></section>
+
+<section class="wrap" aria-labelledby="pick">
+  <h2 class="sec" id="pick">1 · Choose your competition</h2>
+  <div class="comps" role="radiogroup" aria-labelledby="pick" id="comps"></div>
+
+  <div class="grid2">
+    <article class="card xbrief" id="brief" aria-live="polite"></article>
+
+    <div class="card" id="formCard">
+      <h2 class="sec" style="margin-top:0">2 · Your details</h2>
+      <form id="f" novalidate autocomplete="on">
+        <div class="row"><label class="l" for="name" id="nameL">Handle</label>
+          <input class="in" id="name" maxlength="24" autocomplete="nickname"><div class="fine" id="nameHint">Shown on the scoreboard. Kids: use a nickname, not your full name.</div></div>
+        <div class="row" id="plRow" hidden><label class="l" id="plL">COD Mobile in-game names</label><div class="pl" id="pl"></div></div>
+        <div class="row" id="dayRow" hidden><span class="l" id="dayL">Which day will you come? (you can try any day)</span>
+          <div class="days" role="radiogroup" aria-labelledby="dayL">
+            <label><input type="radio" name="day" value="Fri 18 Dec"><span>Fri 18</span></label>
+            <label><input type="radio" name="day" value="Sat 19 Dec"><span>Sat 19</span></label>
+            <label><input type="radio" name="day" value="Sun 20 Dec"><span>Sun 20</span></label>
+          </div></div>
+        <div class="row"><label class="l" for="contact">Contact name</label><input class="in" id="contact" maxlength="40" autocomplete="name"></div>
+        <div class="row"><label class="l" for="wa">WhatsApp number</label><input class="in" id="wa" inputmode="tel" autocomplete="tel" placeholder="082 123 4567"><div class="fine">Only used to send you match times and results. Never shown publicly.</div></div>
+        <div class="row"><label class="tick"><input type="checkbox" id="minor"> The player (or someone in the team) is under 18</label>
+          <div class="guard" id="guard" hidden>
+            <div class="row" style="margin-top:10px"><label class="l" for="gName">Parent or guardian name</label><input class="in" id="gName" maxlength="40"></div>
+            <div class="row" style="margin:0"><label class="l" for="gPhone">Parent or guardian cellphone</label><input class="in" id="gPhone" inputmode="tel" placeholder="082 123 4567"></div>
+          </div></div>
+        <div class="row"><label class="tick"><input type="checkbox" id="consent"> Section 31 may contact me on WhatsApp about this competition.</label></div>
+        <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" tabindex="-1" autocomplete="off"></div>
+        <button class="btn primary big" id="go" type="submit">Get my entry code</button>
+        <p class="err" id="err" role="alert"></p>
+        <p class="fine" style="margin:0">Pay at the Section 31 stall before your first game. Entry is confirmed once paid.</p>
+      </form>
+      <div class="done" id="done" hidden>
+        <div class="kicker" id="dK">You're in</div>
+        <div class="xcode" id="dCode"></div>
+        <p id="dMsg" style="margin:0"></p>
+        <p class="muted" id="dPay" style="margin:8px 0 0"></p>
+        <p class="fine">Screenshot this screen and show it at the stall.</p>
+        <div class="btns"><a class="btn primary" id="dWa" target="_blank" rel="noopener" hidden>Send code on WhatsApp</a><button class="btn" id="again" type="button">Enter another competition</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="schedule" aria-labelledby="schedH">
+  <h2 class="sec" id="schedH">Weekend schedule</h2>
+  <p class="muted" style="margin:0">Market hours: Fri 2pm–10pm · Sat 10am–10pm · Sun from 10am. Times may shift a little on the day; registered players get a WhatsApp.</p>
+  <div class="sched" id="sched"></div>
+</section>
+</main>
+
+<div class="f" role="contentinfo"><div class="wrap">Section 31 · comics, challenges, gaming &amp; intel · part of the <a href="https://indusvalley.earth/">Indus Valley</a> mall. Handles only on public scoreboards; contact details stay private (POPIA).</div></div>
+
+<script>
+{
+/* ===== SETTINGS: edit here ===== */
+const API = 'https://script.google.com/macros/s/AKfycbw2t57hCL4K-i3zEI2qOAMQEXhCrJ9_st3xvNM8C9IqWNu0JMu8lNlyUHvctodtLn7h/exec';
+const WHATSAPP = '';   // store WhatsApp, digits with country code (e.g. 27821234567). '' hides the "Send code" button.
+const COMPS = [   // soon:true shows "Coming soon" and closes sign-up for that competition
+  { id:'cod1',  z:'var(--violet)', kick:'Holodeck', name:'COD Mobile · 1v1', players:1,
+    when:'Starts this weekend (4–6 Dec) · winners Sat 19 Dec, 5pm', price:'R50 per player', places:'32 players',
+    format:'Two-week 1v1 tournament. Play your matches at the Section 31 stall on market weekends; the bracket is decided by Sat 19 Dec and the winner is crowned at 5pm.',
+    prize:'To be announced', bring:['Your phone with COD Mobile installed and updated','Fully charged phone or a power bank','Earphones'] },
+  { id:'cod2',  z:'var(--violet)', kick:'Holodeck', name:'COD Mobile · 2v2', players:2,
+    when:'Starts this weekend (4–6 Dec) · winners Sat 19 Dec, 5pm', price:'R100 per team', places:'16 teams',
+    format:'Two-week 2v2 tournament for teams of two. Play your matches at the stall on market weekends; winners crowned Sat 19 Dec, 5pm.',
+    prize:'To be announced', bring:['Both phones with COD Mobile installed and updated','Charged phones or power banks','Earphones'] },
+  { id:'squad', z:'var(--violet)', kick:'Holodeck', name:'COD Mobile · Squads', players:4,
+    when:'Starts this weekend (4–6 Dec) · winners Sat 19 Dec, 5pm', price:'R150 per squad of 4', places:'8 squads',
+    format:'Battle royale in a custom room. Points for placement and kills across the tournament; highest total by Sat 19 Dec, 5pm wins.',
+    prize:'To be announced', bring:['4 phones with COD Mobile installed and updated','Charged phones or power banks','Earphones'] },
+  { id:'fcm',   z:'var(--violet)', kick:'Holodeck', name:'EA FC Mobile League', players:1,
+    when:'Starts this weekend (4–6 Dec) · winner Sat 19 Dec, 5pm', price:'R30 per match', price2:'10 matches for R250', places:'No limit',
+    format:'Leaderboard league: play as many friendly matches as you like at the stall. Win = 3 points, draw = 1. You can play the same opponent at most twice. Ties are split by goal difference. Top of the table on Sat 19 Dec at 5pm wins.',
+    prize:'To be announced', bring:['Your phone with EA SPORTS FC Mobile installed and updated','Charged phone or power bank'] },
+  { id:'cube',  z:'var(--amber)',  kick:'Kobayashi Maru', name:'Cube Clash', players:1,
+    when:'Any time at the stall, from this weekend · winner Sun 20 Dec, 5pm', price:'R30 · 1 solve', price2:'R50 · 2 solves', places:'No limit',
+    format:'Fastest single 3×3 solve wins. Everyone gets the same scramble and 15 seconds to inspect. Try as often as you like; only your best time counts.',
+    prize:"Roman's Pizza special (2 pizzas + Coke)", bring:['Nothing: cubes provided (bring your own 3×3 if you prefer)'] },
+  { id:'chess', soon:true, z:'var(--mint)',   kick:'Kobayashi Maru', name:'Chess Rapid', players:1,
+    when:'Sat 19 Dec from 11am · rounds 4–5 Sun', price:'R50 per player', places:'16 players',
+    format:'5 rounds (Swiss system), 10 minutes per player per game. Win = 1 point, draw = ½. Most points wins.',
+    prize:'To be announced', bring:['Nothing: boards and clocks provided'] }
+];
+const SCHEDULE = [
+  { d:'4–6 Dec', h:'this weekend', items:[['Fri–Sun','COD Mobile tournament and EA FC Mobile league start. Register online or at the stall']] },
+  { d:'Fri 18 Dec', h:'2pm – 10pm', items:[['2pm','Cube Clash opens'],['4pm','COD Mobile matches']] },
+  { d:'Sat 19 Dec', h:'10am – 10pm', items:[['All day','Cube Clash'],['1pm','COD Mobile final matches'],['5pm','COD Mobile and FC Mobile winners crowned']] },
+  { d:'Sun 20 Dec', h:'from 10am', items:[['All day','Cube Clash last tries'],['All day','Chess: coming soon, ask us in store']] },
+  { d:'Sun 20 Dec', h:'5pm', finale:true, items:[['5pm','Cube Clash and Chess close · winners announced']] }
+];
+/* ================================ */
+const DEMO = !API || /[?&]demo=1/.test(location.search);
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let sel = null, counts = {};
+if (DEMO) $('demoNote').hidden = false;
+
+function renderComps(){
+  $('comps').innerHTML = COMPS.map(c => {
+    const k = counts[c.id], left = k && k.left, full = left === 0;
+    if (c.soon) return `<button type="button" class="comp soon" role="radio" aria-checked="false" aria-disabled="true" data-id="${c.id}" style="--z:${c.z}"><span class="ck">${esc(c.kick)}</span><span class="cn">${esc(c.name)}</span><span class="cw">Coming soon</span><span class="cs">Ask us in store</span></button>`;
+    const s = !k ? c.places : k.cap ? (full ? 'Full · join the waitlist' : `${left} of ${k.cap} places left`) : `${k.count} signed up`;
+    return `<button type="button" class="comp" role="radio" aria-checked="${sel && sel.id===c.id}" data-id="${c.id}" style="--z:${c.z}">
+      <span class="ck">${esc(c.kick)}</span><span class="cn">${esc(c.name)}</span><span class="cw">${esc(c.when)}</span>
+      <span class="cp">${esc(c.price)}${c.price2?' · '+esc(c.price2):''}</span><span class="cs${full?' full':left!=null&&left<=3?' low':''}">${esc(s)}</span></button>`;
+  }).join('');
+}
+function renderBrief(){
+  const c = sel;
+  if (!c){ $('brief').innerHTML = '<div class="kicker">Briefing</div><h3>Pick a competition</h3><p class="muted" style="margin:0">Tap one of the cards above to see how it works, the times and the price.</p>'; return; }
+  $('brief').style.setProperty('--z', c.z);
+  $('brief').innerHTML = `<div class="kicker" style="--z:${c.z}">${esc(c.kick)} · briefing</div><h3>${esc(c.name)}</h3>
+    <dl><dt>When</dt><dd>${esc(c.when)}</dd><dt>Entry</dt><dd>${esc(c.price)}${c.price2?'<br>'+esc(c.price2):''}</dd>
+    <dt>Format</dt><dd>${esc(c.format)}</dd><dt>Prize</dt><dd>${esc(c.prize)}</dd><dt>Places</dt><dd>${esc(c.places)}</dd></dl>
+    <div class="fine" style="margin-top:14px">Bring</div><ul>${c.bring.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>`;
+}
+function renderForm(){
+  const c = sel, team = c && c.players > 1, cod = c && c.id.startsWith('cod') || c && c.id==='squad';
+  document.getElementById('formCard').style.setProperty('--z', c ? c.z : 'var(--cyan)');
+  $('nameL').textContent = team ? 'Team name' : 'Handle';
+  $('nameHint').textContent = team ? 'Shown on the scoreboard.' : 'Shown on the scoreboard. Kids: use a nickname, not your full name.';
+  $('plRow').hidden = !cod;
+  if (cod){
+    const n = c.players, old = [...$('pl').querySelectorAll('input')].map(i=>i.value);
+    $('plL').textContent = n > 1 ? `COD Mobile in-game names (all ${n} players)` : 'Your COD Mobile in-game name';
+    $('pl').innerHTML = Array.from({length:n},(_,i)=>`<input class="in" maxlength="24" aria-label="Player ${i+1} in-game name" placeholder="Player ${i+1}" value="${esc(old[i]||'')}">`).join('');
+  }
+  $('dayRow').hidden = !(c && c.id==='cube');
+  $('go').textContent = c ? `Get my entry code · ${c.name}` : 'Get my entry code';
+}
+function pick(id){
+  sel = COMPS.find(c=>c.id===id) || null; renderComps(); renderBrief(); renderForm();
+  $('err').textContent=''; history.replaceState(null,'','#'+(sel?sel.id:''));
+}
+$('comps').addEventListener('click', e => { const b = e.target.closest('.comp'); if (b && b.classList.contains('soon')) return; if (b){ pick(b.dataset.id); if (innerWidth<760) $('brief').scrollIntoView({behavior:'smooth',block:'start'}); } });
+$('comps').addEventListener('keydown', e => {
+  if (!['ArrowRight','ArrowLeft','ArrowDown','ArrowUp'].includes(e.key)) return; e.preventDefault();
+  const i = COMPS.findIndex(c=>c===sel), n = (i + (/Right|Down/.test(e.key)?1:-1) + COMPS.length) % COMPS.length;
+  if (COMPS[n].soon) return; pick(COMPS[n].id); $('comps').children[n].focus();
+});
+$('minor').addEventListener('change', () => { $('guard').hidden = !$('minor').checked; });
+
+function phoneOk(v){ let d = String(v).replace(/\D/g,''); if (d.length===10 && d[0]==='0') d='27'+d.slice(1); return /^27[6-8]\d{8}$/.test(d); }
+function fail(msg, el){ $('err').textContent = msg; if (el){ el.classList.add('bad'); el.focus(); } return false; }
+function check(){
+  document.querySelectorAll('.in.bad').forEach(x=>x.classList.remove('bad'));
+  if (!sel) return fail('Choose a competition first (step 1).');
+  if ($('name').value.trim().length < 2) return fail(sel.players>1?'Enter your team name.':'Enter your handle.', $('name'));
+  if (!$('plRow').hidden) for (const i of $('pl').querySelectorAll('input')) if (!i.value.trim()) return fail('Enter every player’s in-game name.', i);
+  if ($('contact').value.trim().length < 2) return fail('Enter a contact name.', $('contact'));
+  if (!phoneOk($('wa').value)) return fail('Enter a valid SA cellphone number, e.g. 082 123 4567.', $('wa'));
+  if ($('minor').checked){
+    if ($('gName').value.trim().length < 2) return fail('Enter the parent or guardian’s name.', $('gName'));
+    if (!phoneOk($('gPhone').value)) return fail('Enter the parent or guardian’s cellphone number.', $('gPhone'));
+  }
+  if (!$('consent').checked) return fail('Please tick that we may contact you about this competition.', $('consent'));
+  return true;
+}
+async function call(body){
+  if (DEMO){ await new Promise(r=>setTimeout(r,500)); const k=counts[body.comp]||{count:0}; return {ok:true, code:{cube:'CUBE',cod1:'C1V1',cod2:'C2V2',squad:'CSQD',chess:'CHSS',fcm:'FCML'}[body.comp]+'-'+String((k.count||0)+1).padStart(3,'0'), status:'registered', price:sel.price}; }
+  const r = await fetch(API, { method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(body) });
+  return r.json();
+}
+$('f').addEventListener('submit', async e => {
+  e.preventDefault(); $('err').textContent='';
+  if (!check()) return;
+  const body = { action:'enter', comp:sel.id, name:$('name').value.trim(), contact:$('contact').value.trim(), whatsapp:$('wa').value,
+    players:[...$('pl').querySelectorAll('input')].map(i=>i.value.trim()), day:(document.querySelector('input[name=day]:checked')||{}).value||'',
+    minor:$('minor').checked, guardian:$('gName').value.trim(), guardianPhone:$('gPhone').value, consent:$('consent').checked, website:$('website').value };
+  if (sel.players < 2) body.players = sel.id.startsWith('cod') ? body.players : [];
+  $('go').disabled = true; $('go').textContent = 'Sending…';
+  try{
+    const r = await call(body);
+    if (!r.ok) { fail(r.error || 'Something went wrong. Try again or sign up at the stall.'); return; }
+    showDone(r, body);
+    loadCounts();
+  }catch(err){ fail('No connection. Check your signal and try again, or sign up at the stall.'); }
+  finally{ $('go').disabled = false; renderForm(); }
+});
+function showDone(r, body){
+  $('f').hidden = true; $('done').hidden = false;
+  const wl = r.status === 'waitlist';
+  $('dK').textContent = r.again ? 'You were already signed up' : wl ? 'On the waitlist' : 'You’re in';
+  $('dCode').textContent = r.code;
+  $('dMsg').innerHTML = `<b>${esc(body.name)}</b> · ${esc(sel.name)}`;
+  $('dPay').textContent = wl ? 'All places are taken. We’ll WhatsApp you if a place opens up. Don’t pay yet.'
+    : `Pay ${sel.price}${sel.price2?' (or '+sel.price2+')':''} at the Section 31 stall before your first game. ${sel.when}.`;
+  if (WHATSAPP){ $('dWa').hidden=false; $('dWa').href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`Section 31 entry ${r.code}: ${body.name}, ${sel.name}`)}`; }
+  $('done').scrollIntoView({behavior:'smooth', block:'center'});
+}
+$('again').addEventListener('click', () => { $('done').hidden = true; $('f').hidden = false; $('name').value=''; $('pl').querySelectorAll('input').forEach(i=>i.value=''); pick(null); $('comps').scrollIntoView({behavior:'smooth'}); });
+
+async function loadCounts(){
+  if (DEMO) { counts = {cube:{count:12,cap:0,left:null},cod1:{count:9,cap:32,left:23},cod2:{count:4,cap:16,left:12},squad:{count:6,cap:8,left:2},chess:{count:16,cap:16,left:0},fcm:{count:5,cap:0,left:null}}; renderComps(); return; }
+  try{ const r = await (await fetch(API+'?action=entries')).json(); if (r.ok){ counts = r.comps; renderComps(); } }catch(e){ /* counts are optional */ }
+}
+$('sched').innerHTML = SCHEDULE.map(d => `<div class="day${d.finale?' finale':''}"><div><b>${esc(d.d)}</b><div class="dt2">${esc(d.h)}</div></div><ul>${d.items.map(i=>`<li><span class="dt2">${esc(i[0])}</span><span>${esc(i[1])}</span></li>`).join('')}</ul></div>`).join('');
+
+const start = location.hash.slice(1);
+pick(COMPS.some(c=>c.id===start && !c.soon) ? start : null);
+loadCounts();
+}
+</script>
+</body>
+</html>
